@@ -1,0 +1,9 @@
+HTTP/2 200 
+date: Fri, 18 Dec 2026 19:40:02 GMT
+content-type: text/html; charset=utf-8
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+set-cookie: <redacted Cloudflare __cf_bm bot-management cookie>
+server: cloudflare
+cf-ray: a6c0a3135b009648-DEL
+

@@ -1,0 +1,31 @@
+{
+ "meta": {
+  "id": "68d19242-89b1-470c-8604-5dadf98451b5",
+  "created": "2026-12-18T19:41:08.160Z",
+  "request": {
+   "brands": [
+    "Nike"
+   ],
+   "country": "US",
+   "per_brand": 1,
+   "reuse": true
+  },
+  "stats": {
+   "status": "scraping",
+   "analysed": 0,
+   "pulled": 0,
+   "scraped": 0,
+   "errors": 0,
+   "judgments": 0,
+   "elapsed": 4,
+   "mismatches": 0,
+   "pages_read": 0,
+   "analysis_cost": 0
+  }
+ },
+ "ads": [],
+ "rows": [],
+ "state": "scraping",
+ "terminal": false,
+ "live": true
+}

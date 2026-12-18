@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AdIntel by Outskill</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/studio.css">
+<link rel="stylesheet" href="/static/outskill.css">
+<link rel="icon" href="/brand/icon.avif" type="image/avif">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><img src="/static/outskill.svg" width="88" height="26" alt="Outskill"><span class="product-name">AdIntel</span></div>
+</header>
+
+<main>
+  <section class="search-card" id="searchCard">
+    <div class="hero">
+      <div class="hero-copy"><span class="source-label">Meta Ad Library</span><h1>AdIntel<span>.</span></h1>
+      <p>Explore live Facebook and Instagram ads. See how each advertiser hooks attention, frames an offer, and asks for the click.</p></div>
+      <canvas id="signal" aria-hidden="true"></canvas><button type="button" id="motionToggle" aria-label="Pause animation" title="Pause animation">Ⅱ</button>
+    </div>
+    <button class="search-switch" id="searchSwitch" aria-expanded="false" aria-controls="searchForm"><span>Search settings</span><span aria-hidden="true">⌄</span></button>
+    <form id="searchForm" autocomplete="off">
+      <label class="query-label" for="queryInput">Advertiser search</label>
+      <div class="search-entry">
+      <div class="gbar" id="gbar">
+        <div class="query" id="queryBox">
+          <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <div class="chips" id="chips"></div>
+          <input id="queryInput" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="recent"
+            placeholder="Enter a name, page link or ID">
+          <button type="button" class="qclear" id="qclear" aria-label="Clear search" title="Clear" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+          </button>
+        </div>
+        <div class="recent" id="recent" role="listbox" aria-label="Recent searches" hidden></div>
+      </div>
+        <button class="primary" id="searchBtn" type="submit">Search ads</button>
+      </div>
+      <div class="controls">
+        <div class="filters-row">
+          <label class="select"><span>Country</span>
+            <select id="country">
+              <option value="IN" selected>India</option>
+              <option value="US">United States</option>
+              <option value="GB">United Kingdom</option>
+              <option value="AE">United Arab Emirates</option>
+              <option value="SG">Singapore</option>
+              <option value="AU">Australia</option>
+              <option value="CA">Canada</option>
+              <option value="ALL">All countries</option>
+            </select>
+          </label>
+
+          <label class="select"><span>Ads per advertiser</span>
+            <select id="perBrand">
+              <option>1</option><option>5</option><option>10</option><option>25</option><option>50</option><option>100</option><option value="0" selected>Unlimited</option>
+            </select>
+          </label>
+          <label class="check"><input type="checkbox" id="reuse" checked> Reuse recent results (6h)</label>
+        </div>
+        <button type="button" class="ghost" id="demoBtn">Replay Nike search</button>
+        <div class="search-meta">
+
+          <span id="estimate" class="estimate"></span>
+        </div>
+      </div>
+      <p id="searchError" role="alert" hidden></p>
+      <p class="tip">Press Enter to add another advertiser. Use a page link or ID for an exact match.</p>
+    </form>
+  </section>
+
+  <section id="runView" hidden>
+    <div class="wr" id="wr">
+      <div class="wr-head">
+        <div>
+          <h2 class="wr-title" id="runTitle"></h2>
+          <div class="wr-sub" id="runSub"></div>
+        </div>
+        <div class="run-actions">
+          <span class="status" id="statusBadge"></span>
+          <button id="replayBtn" class="wr-btn" hidden>▶ Replay</button>
+          <button id="summaryBtn" class="wr-btn" hidden>View report</button>
+          <button id="stopBtn" class="wr-btn" hidden>Stop</button>
+          <a id="csvBtn" class="wr-btn" hidden>CSV</a>
+        </div>
+      </div>
+
+      <section class="acquisition" aria-labelledby="scanTitle">
+        <div class="scan-copy"><span class="source-label">Meta Ad Library</span><h3 id="scanTitle">Finding active ads</h3>
+        <p>Collecting creatives for this search. The live breakdown starts as ads arrive.</p>
+        <div class="scan-clock"><i aria-hidden="true"></i><span id="scanClock">0s elapsed</span></div></div>
+        <canvas id="scanField" aria-hidden="true"></canvas>
+        <button type="button" id="scanToggle" aria-label="Pause scan animation">Ⅱ</button></section>
+      <div class="tiles">
+        <div class="tile dark"><div class="tl">Ads read</div><div class="tv" id="tAds">0</div></div>
+        <div class="tile dark"><div class="tl">Ad judgments</div><div class="tv" id="tJudg">0</div></div>
+        <div class="tile"><div class="tl">Advertisers</div><div class="tv" id="tAdv">0</div></div>
+        <div class="tile"><div class="tl">Judgments / sec</div><div class="tv" id="tRate">0</div></div>
+        <div class="tile"><div class="tl">Elapsed</div><div class="tv"><span id="tTime">0.0</span><small>s</small></div></div>
+        <div class="tile"><div class="tl">Analysis cost</div><div class="tv" id="tCost">$0.0000</div><div class="tn" id="tCostNote"></div></div>
+      </div>
+
+      <div class="wr-notice" id="notice" hidden></div>
+
+      <div class="sortp" id="sortp">
+        <div class="sp-head">
+          <div class="sp-prompt">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z"/></svg>
+            <span id="spPrompt"></span>
+          </div>
+          <div class="sp-by" id="spBy" role="group" aria-label="Sort ads by">
+            <button type="button" data-by="creative_format" class="on" aria-pressed="true">Format</button>
+            <button type="button" data-by="hook_type" aria-pressed="false">Hook</button>
+            <button type="button" data-by="offer_type" aria-pressed="false">Offer</button>
+            <button type="button" data-by="awareness_stage" aria-pressed="false">Stage</button>
+          </div>
+          <b id="adsCount">0 / 0</b>
+        </div>
+        <div class="sp-stage" id="stage">
+          <div class="sp-pile" id="pile">
+            <span class="sp-cap" id="pileCap">Unsorted</span>
+            <div class="sp-ready" id="spReady" hidden></div>
+          </div>
+          <div class="sp-bins" id="bins"></div>
+          <canvas id="trails" aria-hidden="true"></canvas>
+          <div class="sp-fly" id="fly"></div>
+        </div>
+        <div class="sp-foot">
+          <span id="spStatus" role="status"></span>
+          <div class="sp-bar"><i id="spBar"></i></div>
+          <div class="sp-key" id="legend"></div>
+        </div>
+      </div>
+
+      <section class="creative-report" id="creativeReport" aria-labelledby="reportHeading" hidden></section>
+      <div class="wr-grid">
+        <div class="wr-left">
+          <div class="panel">
+            <div class="ph"><span>Ad preview</span><b id="avMeta"></b></div>
+            <div class="adview" id="adview"><div class="td-empty">The real ad shows here, in sync with the teardown.</div></div>
+          </div>
+        </div>
+        <div class="wr-right">
+          <div class="panel">
+            <div class="ph"><span>Teardown</span><b id="tdMs"></b></div>
+            <div class="td" id="td"><div class="td-empty">Waiting for the first ad…</div></div>
+          </div>
+          <div class="panel">
+            <div class="ph"><span>Category breakdown</span><b id="catCount">0 ads</b></div>
+            <div class="cat" id="cat"></div>
+          </div>
+          <div class="panel">
+            <div class="ph"><span>Needs review</span><b id="humanCount">0</b></div>
+            <div class="human" id="human"><div class="td-empty">Low-confidence calls land here.</div></div>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <details class="rawfeed" id="rawfeed">
+      <summary>Raw feed <span class="muted" id="consoleCount"></span>
+        <label class="inline small"><input type="checkbox" id="autoscroll" checked> auto-scroll</label></summary>
+      <div class="console" id="console"></div>
+    </details>
+
+    <h2 class="library-heading">Creative library</h2>
+    <nav class="tabs" id="tabs">
+      <button data-tab="ads" class="active">Ads <span id="nAds"></span></button>
+      <button data-tab="mismatch">Mismatches <span id="nMis"></span></button>
+      <button data-tab="brands">Brands</button>
+    </nav>
+
+    <div id="tab-ads" class="tab">
+      <div class="filters" id="filters"></div>
+      <div class="ad-grid" id="adGrid"></div><button id="moreAds" class="ghost" hidden>Show more ads</button>
+    </div>
+    <div id="tab-mismatch" class="tab" hidden><div id="misList"></div></div>
+    <div id="tab-brands" class="tab" hidden><div id="brandTable"></div></div>
+  </section>
+</main>
+<script src="/static/scan.js"></script>
+<script src="/static/signal.js"></script>
+<script src="/static/report.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

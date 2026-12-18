@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "id": "68d19242-89b1-470c-8604-5dadf98451b5",
+  "created": "2026-12-18T19:41:08.160Z",
+  "request": {
+   "brands": [
+    "Nike"
+   ],
+   "country": "US",
+   "per_brand": 1,
+   "reuse": true
+  },
+  "stats": {
+   "status": "done",
+   "analysed": 1,
+   "pulled": 1,
+   "scraped": 1,
+   "errors": 0,
+   "judgments": 17,
+   "elapsed": 18,
+   "mismatches": 0,
+   "pages_read": 0,
+   "analysis_cost": 0.000112812
+  }
+ },
+ "ads": [
+  {
+   "ad_id": "3422506447952881",
+   "brand": "Nike",
+   "page_id": "15087023444",
+   "page_avatar": "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/913277567_1452153306410995_121221795579728436_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=T3y5CqQ94C0Q7kNvwG_fTcb&_nc_oc=Adq1fl3XWXMXwb69DlklQbM_3UflZizjqrnEKpR2YAUU4K5Fq0hotQeORuG_voxmx0U&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQWttTP9-O6zCzTyAP-VgdV5qfalbV8rG1w30KWP82FU7Q&oe=6B2B5891",
+   "format": "dpa",
+   "body": "Get the gear not afraid to put in the work.",
+   "headline": "Nike Air Monarch IV",
+   "link_description": "",
+   "cta_button": "Shop now",
+   "landing_url": "https://www.nike.com/",
+   "image_urls": [
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/914352421_2065768810767905_7886145108256442527_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=S9nobCEe16QQ7kNvwEC0xc-&_nc_oc=AdqZa_VJiAiT7fI8Ou0qVNmbEc9zqEyNFU_Jy2B20LighMR6DovrcIpcmLjDl6Kavn0&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQVsI_GtHvDBbJVksFZCuzWO9ERhPoSs1Oh3Wgbe_w_YvQ&oe=6B2B4C93",
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/906839876_1144488994664074_4514647883892411441_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Zs3dkm3TzL4Q7kNvwHQybBj&_nc_oc=AdpQ-IfUUvMZ8RwU5_oQuLWVcrauajmfAkbkDLBqUtH8VAh9m-g2-_t9dMBd41Twy5w&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQV9OeTbGS4ltUl0zfwBkUua2OBLmrzsP8AgBQgweXjyRA&oe=6B2B79F0",
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/911312734_1834093471128742_4479434700582756034_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=D_QzYW0e-DQQ7kNvwGXrn3X&_nc_oc=AdreZVIeD3i5aPBnFo9N0GiTcphj0PVYnQ5mMM2OppKvlOZeQBDbfBfK0gqNXfmzPC0&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQUmqih7NX0oijAWkztJeFFR0taHXVP3pIOxNQ5i8totZQ&oe=6B2B63B1",
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/906970799_2913213295724022_297191749843925251_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oheTUviOKk8Q7kNvwEBbsXk&_nc_oc=AdqTnE7XlZYdXrlAsCxWShRx2OTa6sccTOUkj5NZ1W0Wpbfw-j2cXzmxU4-sVuVaDgw&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQWcc0FRxn8GJk2DbXWOibFymoD4cF5_w9AXoEcBgzbQIg&oe=6B2B58FF"
+   ],
+   "video_thumbnail_url": null,
+   "video_url": null,
+   "variant_count": null,
+   "days_running": 30,
+   "card_count": 6,
+   "ad_library_url": "https://www.facebook.com/ads/library/?id=3422506447952881",
+   "is_active": true,
+   "preview_path": "/api/runs/68d19242-89b1-470c-8604-5dadf98451b5/preview/3422506447952881"
+  }
+ ],
+ "rows": [
+  {
+   "ad_id": "3422506447952881",
+   "brand": "Nike",
+   "page_id": "15087023444",
+   "page_avatar": "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/913277567_1452153306410995_121221795579728436_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=T3y5CqQ94C0Q7kNvwG_fTcb&_nc_oc=Adq1fl3XWXMXwb69DlklQbM_3UflZizjqrnEKpR2YAUU4K5Fq0hotQeORuG_voxmx0U&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQWttTP9-O6zCzTyAP-VgdV5qfalbV8rG1w30KWP82FU7Q&oe=6B2B5891",
+   "format": "dpa",
+   "body": "Get the gear not afraid to put in the work.",
+   "headline": "Nike Air Monarch IV",
+   "link_description": "",
+   "cta_button": "Shop now",
+   "landing_url": "https://www.nike.com/",
+   "image_urls": [
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/914352421_2065768810767905_7886145108256442527_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=S9nobCEe16QQ7kNvwEC0xc-&_nc_oc=AdqZa_VJiAiT7fI8Ou0qVNmbEc9zqEyNFU_Jy2B20LighMR6DovrcIpcmLjDl6Kavn0&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQVsI_GtHvDBbJVksFZCuzWO9ERhPoSs1Oh3Wgbe_w_YvQ&oe=6B2B4C93",
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/906839876_1144488994664074_4514647883892411441_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Zs3dkm3TzL4Q7kNvwHQybBj&_nc_oc=AdpQ-IfUUvMZ8RwU5_oQuLWVcrauajmfAkbkDLBqUtH8VAh9m-g2-_t9dMBd41Twy5w&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQV9OeTbGS4ltUl0zfwBkUua2OBLmrzsP8AgBQgweXjyRA&oe=6B2B79F0",
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/911312734_1834093471128742_4479434700582756034_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=D_QzYW0e-DQQ7kNvwGXrn3X&_nc_oc=AdreZVIeD3i5aPBnFo9N0GiTcphj0PVYnQ5mMM2OppKvlOZeQBDbfBfK0gqNXfmzPC0&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQUmqih7NX0oijAWkztJeFFR0taHXVP3pIOxNQ5i8totZQ&oe=6B2B63B1",
+    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/906970799_2913213295724022_297191749843925251_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oheTUviOKk8Q7kNvwEBbsXk&_nc_oc=AdqTnE7XlZYdXrlAsCxWShRx2OTa6sccTOUkj5NZ1W0Wpbfw-j2cXzmxU4-sVuVaDgw&_nc_zt=14&_nc_ht=scontent-ssn1-1.xx&_nc_gid=O6oGpD-FTuyiIRfbqan9mQ&_nc_ss=7b389&oh=00_AQWcc0FRxn8GJk2DbXWOibFymoD4cF5_w9AXoEcBgzbQIg&oe=6B2B58FF"
+   ],
+   "video_thumbnail_url": null,
+   "video_url": null,
+   "variant_count": null,
+   "days_running": 30,
+   "card_count": 6,
+   "ad_library_url": "https://www.facebook.com/ads/library/?id=3422506447952881",
+   "is_active": true,
+   "preview_path": "/api/runs/68d19242-89b1-470c-8604-5dadf98451b5/preview/3422506447952881",
+   "first_line": "Get the gear not afraid to put in the work.",
+   "button_label": "Shop now",
+   "creative_sent": false,
+   "needs_review": "hook_type,creative_format,driver,funnel",
+   "judgments": 17,
+   "cost_usd": 0.000112812,
+   "tokens": 2686,
+   "requests": 1,
+   "lp_status": "catalog",
+   "hook_type": "other",
+   "hook_type_conf": 0.34,
+   "offer_type": "full_price",
+   "offer_type_conf": 0.81,
+   "cta_ask": "buy_now",
+   "cta_ask_conf": 0.99,
+   "awareness_stage": "product_aware",
+   "awareness_score": 2.68,
+   "awareness_conf": 0.73,
+   "creative_format": "lifestyle_aspiration",
+   "creative_format_conf": 0.38,
+   "driver": "trust_quality",
+   "driver_conf": 0.33,
+   "funnel": "retargeting_close",
+   "funnel_conf": 0.28,
+   "hook_specificity": 0.22,
+   "hook_specificity_conf": 0.78,
+   "hook_specificity_probs": [
+    0.78,
+    0.22,
+    0,
+    0
+   ],
+   "offer_strength": 0.98,
+   "offer_strength_conf": 0.98,
+   "offer_strength_probs": [
+    0.02,
+    0.98,
+    0,
+    0
+   ],
+   "durability": 2.96,
+   "durability_conf": 0.97,
+   "durability_probs": [
+    0,
+    0,
+    0.03,
+    0.97
+   ],
+   "claim_risk": 0.07,
+   "tag_uses_specific_numbers": 0.07,
+   "tag_mentions_price": 0.03,
+   "tag_has_testimonial": 0.03,
+   "tag_has_urgency": 0.03,
+   "tag_has_guarantee": 0.05,
+   "tag_targets_specific_audience": 0.21,
+   "analysis_ms": 1639
+  }
+ ],
+ "state": "done",
+ "terminal": true,
+ "live": false
+}
