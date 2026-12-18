@@ -20,7 +20,7 @@ function renderCreativeReport() {
   }
   const offer = leading('offer_type'), cta = leading('cta_ask'), hook = leading('hook_type');
   const conclusions = [];
-  if (hook) conclusions.push('Outskill classified ' + number(hook[1]) + ' of ' + number(n) + ' openings as “' + label(hook[0]) + '”.');
+  if (hook) conclusions.push('AdIntel classified ' + number(hook[1]) + ' of ' + number(n) + ' openings as “' + label(hook[0]) + '”.');
   if (offer && cta) {
     const both = analysed.filter(r => r.offer_type === offer[0] && r.cta_ask === cta[0]).length;
     if (both) conclusions.push(number(both) + (both === 1 ? ' ad pairs' : ' ads pair') + ' “' + label(offer[0]) + '” messaging with a “' + label(cta[0]) + '” call to action.');

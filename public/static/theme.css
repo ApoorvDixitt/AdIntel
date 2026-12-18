@@ -2,7 +2,7 @@
 @font-face{font-family:'Fira Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/brand/fira-500.woff2)}
 @font-face{font-family:'Fira Sans';font-style:normal;font-weight:600;font-display:swap;src:url(/brand/fira-600.woff2)}
 :root{--bg:#f5f5f2;--ink:#121212;--ink-2:#555651;--ink-3:#656660;--accent:#385400;--accent-hover:#293e00;--accent-soft:#edf6d7;--line:#dbdcd5;--radius:9px;font-family:'Fira Sans',sans-serif}
-.topbar{background:#101010;color:#fff;border-color:#323232}.brand{gap:16px}.brand img{display:block}.product-name{font-size:16px;font-weight:400;letter-spacing:0;padding-left:16px;border-left:1px solid #555}
+.topbar{background:#101010;color:#fff;border-color:#323232}.brand{gap:16px}.brand img{display:block}.product-name{font-size:17px;font-weight:500;letter-spacing:-.01em}
 .hero{background:linear-gradient(90deg,#111 2%,rgba(14,14,14,.91) 40%,rgba(14,14,14,.42) 75%),url('/brand/hero.webp') center 53%/cover}
 .hero::before{display:none}.hero h1{font-weight:500;letter-spacing:-.045em}.hero h1 span,.source-label,.report-head .source-label{color:#b8ef43}.hero p,.scan-copy p{color:#e0e0dc}.hero,.search-card,.report-head,.creative-report,.sortp,.acquisition{border-radius:10px}.hero{border-radius:9px 9px 0 0}
 .primary{background:#b8ef43;color:#111;font-weight:500;border-radius:4px}.primary:hover{background:#c9f776}.select,.query,.ghost,.wr-btn{border-radius:5px}.primary:focus-visible{outline-color:#111}

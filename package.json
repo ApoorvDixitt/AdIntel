@@ -1,10 +1,12 @@
 {
   "name": "adintel",
   "version": "1.0.0",
-  "description": "AdIntel: search Meta Ad Library advertisers, collect their live ads and tear down hook, offer, format and landing-page match. Reverse-engineered rebuild of outskill-adintel.",
+  "description": "AdIntel: search Meta Ad Library advertisers, pull their live ads and score each one with the Jev decision model.",
   "type": "module",
   "private": true,
-  "engines": { "node": ">=20.12" },
+  "engines": {
+    "node": ">=22.13"
+  },
   "main": "server/index.js",
   "scripts": {
     "start": "node server/index.js",

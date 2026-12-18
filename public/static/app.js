@@ -378,7 +378,7 @@ function line(t, kind, html) {
 
 // ---------- sort stage ----------
 // Every ad pulled is caught in a messy cyclone of unsorted ads: ragged spiral arms around a clear eye, each thumbnail
-// tumbling inward at its own size and speed and whipping faster as it nears the centre. When Outskill tags an ad it is flung out along a curved
+// tumbling inward at its own size and speed and whipping faster as it nears the centre. When AdIntel tags an ad it is flung out along a curved
 // trail into the bin for its format (or hook, offer, stage). Thumbnails are the same elements the war room highlights and pins.
 const BY = {  // row field -> [name in the prompt, plural for the totals]
   creative_format: ['creative format', 'formats'], hook_type: ['hook', 'hooks'],

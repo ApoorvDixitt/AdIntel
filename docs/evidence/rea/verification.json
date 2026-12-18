@@ -1,0 +1,65 @@
+{
+  "tool": "REA (rea-agents 6.8.0), browser: Brave 158 headless, 1280x720, reduced motion",
+  "original": "https://outskill-adintel.vaibhavsisinty.chatgpt.site/",
+  "captures": {
+    "orig_home": "ev_c14132e84134d692b1607f0358fd28f444b10f1d83432c4479f28362aaf64573",
+    "orig_replay": "ev_3319def630ec65678ea35b8d011c37a74cf2653e0a7fa0fb35b373ebc473bf60",
+    "rebuild_home": "ev_92791694d5a0cfb573f7e0539072d722472abe8b7b24a2750da1792800546027",
+    "rebuild_replay": "ev_186530ddc656ee99a2da3d5073285f16d1c3ee9ff05d4e1d8c892626b62563ea"
+  },
+  "1_rebuild_before_rebrand": {
+    "home_screenshot": {
+      "evidence_id": "ev_0619abc6a205fba6232e9aea1d4a84c3d56665236a3f39c57eeb7902048a77c2",
+      "status": "identical",
+      "compared_pixels": 921600,
+      "changed_pixels": 0,
+      "changed_ratio": 0,
+      "maximum_channel_delta": 0,
+      "channel_threshold": 8
+    },
+    "replay_screenshot": {
+      "evidence_id": "ev_b8186566f7376a5e1a161875691adbf2a70f1bb1ded36c19e8f8b46a4b347b87",
+      "status": "identical",
+      "compared_pixels": 921600,
+      "changed_pixels": 0,
+      "changed_ratio": 0,
+      "maximum_channel_delta": 0,
+      "channel_threshold": 8
+    },
+    "replay_scenario": {
+      "evidence_id": "ev_bc62d20a039ffeb7c98c811990fe892d0dd5ef86d75e727eabf2709e50078f38",
+      "overall_status": "changed",
+      "note": "Only DOM difference: the Cloudflare bot-challenge <script>/<iframe> the original's edge injects. Same-origin request set identical."
+    }
+  },
+  "2_rebranded_rebuild": {
+    "captures": {
+      "rebuild_home": "ev_3407cbd56fbb367e5979fd651a6b5eb4c0d26c04126548cc471adc411c8b7369",
+      "rebuild_replay": "ev_c6628aafd31c222a22c02795940fed6efd87791f02970717de4000eb6bbae25f"
+    },
+    "home_screenshot": {
+      "evidence_id": "ev_9d4080ada5b08fea924331a73bf856b5219ead91259ca1928edc0ba0ab77cf1d",
+      "status": "different",
+      "compared_pixels": 921600,
+      "changed_pixels": 1304,
+      "changed_ratio": 0.0014149305555555556,
+      "maximum_channel_delta": 239,
+      "channel_threshold": 8,
+      "changed_region": "x 103-277, y 21-42 (header wordmark only)"
+    },
+    "replay_screenshot": {
+      "evidence_id": "ev_830e4c5719e2f37548fe62d9041fc9979e9018780761580c23cc13c0a0e007a2",
+      "status": "different",
+      "compared_pixels": 921600,
+      "changed_pixels": 1304,
+      "changed_ratio": 0.0014149305555555556,
+      "maximum_channel_delta": 239,
+      "channel_threshold": 8,
+      "changed_region": "x 64-238, y 21-42 (header wordmark only)"
+    }
+  },
+  "3_search_scenario_on_rebuild": {
+    "evidence_id": "ev_8b55c1e4fdacca180e0778b799dbc5a381aa34ff9ee580edcc79cde0ae677185",
+    "steps": "type Nike -> Search ads -> teardown visible -> report visible: all completed; previews 200"
+  }
+}

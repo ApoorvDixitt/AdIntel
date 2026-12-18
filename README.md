@@ -1,47 +1,74 @@
 # AdIntel
 
-Reverse-engineered rebuild of **AdIntel by Outskill** (`outskill-adintel.vaibhavsisinty.chatgpt.site`): search Meta Ad Library advertisers,
-pull their live Facebook and Instagram ads, and get an AI teardown of each (hook, offer, CTA, format, motivation, funnel and awareness stage,
-quality scores, claim risk, landing-page match), a strategy report, a filterable creative library and a CSV export.
+Search any advertiser in the Meta Ad Library, pull their live Facebook and Instagram ads, and get a teardown of each one:
+hook, offer, call to action, creative format, buying motivation, funnel and awareness stage, three quality scores,
+claim risk, message tags and a landing-page check. It then builds a strategy report, a filterable creative library and a CSV.
 
-* **Frontend:** the original static client, captured byte-for-byte from the live site (`public/`).
-* **Backend:** a new zero-dependency Node.js server (`server/`) implementing the API the client expects.
-* **Findings:** [docs/REVERSE_ENGINEERING.md](docs/REVERSE_ENGINEERING.md) (observed vs inferred vs unknown), [docs/API.md](docs/API.md).
+AdIntel is a working rebuild of an app published on ChatGPT Sites. The frontend is the original's, unchanged except for branding.
+The backend is rebuilt from the original's observed behaviour and runs on the same services the original's own data
+points to: **ScrapeCreators** for ads and **Jev**, TypeSafe's decision model, for every judgment.
+How this was established: [docs/REVERSE_ENGINEERING.md](docs/REVERSE_ENGINEERING.md).
 
-## Run it
+## Quick start
 
 ```bash
-node -v            # 20.12 or newer
-npm start          # http://127.0.0.1:8080
+node -v        # 22.13 or newer (uses the built-in node:sqlite)
+npm start      # http://127.0.0.1:8080
 npm test
 ```
 
-With no configuration it runs **offline**: the "Replay Nike search" button works, and searching "Nike" uses the two bundled sample ads with a rule-based analyser.
+With no keys it runs offline: "Replay Nike search" works, and searching **Nike** analyses two bundled ads with a
+rule-based stand-in for Jev. To search any advertiser, copy `.env.example` to `.env` and add two keys:
 
-For real searches copy `.env.example` to `.env` and set:
+| Key | Get it at | Used for |
+|---|---|---|
+| `SCRAPECREATORS_API_KEY` | https://app.scrapecreators.com | Live ads from the Meta Ad Library |
+| `OPENROUTER_API_KEY` (or `TYPESAFE_API_KEY`) | https://openrouter.ai/settings/keys | Jev judgments (`typesafe/jev-1.14`) |
 
-| Variable | Purpose |
-|---|---|
-| `SCRAPECREATORS_API_KEY` | Pulls live ads from the Meta Ad Library (any advertiser, any country) |
-| `OPENAI_API_KEY` | LLM analysis of each ad and landing page (`OPENAI_MODEL`, default `gpt-4.1-nano`; any OpenAI-compatible `OPENAI_BASE_URL` works) |
+Cost per ad is about $0.0001 for Jev (input tokens only: $0.042 per million on `jev-1.14`, $0.021 on `jev-1.16`) plus ScrapeCreators credits.
+
+## How a search works
+
+1. `POST /api/runs` stores the search and returns its id. Nothing runs yet.
+2. The page polls `POST /api/runs/:id/step` every 1.4 s. Each step does up to `STEP_BUDGET_MS` of work and returns
+   everything collected so far. A run nobody polls does not move, exactly like the original (built for a serverless host).
+3. Collecting: each advertiser is resolved to a Facebook page (`search/companies`), then its active ads are paged in (`company/ads`).
+4. Analysing: one Jev request per ad asks 17 typed questions (6 Choice, 4 Score, 7 Noul). If the ad links to a readable
+   web page, a second request judges whether the page keeps the ad's promise.
+5. Code, not the model, turns the answers into decisions: the review flag, the landing-page mismatch, the awareness stage.
 
 ## Layout
 
 ```
-public/                 original frontend (HTML, JS, CSS, fonts, replay images)
-server/index.js         HTTP server and routes (/api/*, static, CSV, image proxy)
-server/pipeline.js      run lifecycle: collect -> analyse -> landing page -> persist
-server/collectors/      scrapecreators.js (live), fixture.js (offline)
-server/analysis/        llm.js (OpenAI), heuristic.js (offline), landing.js (page reader/judge)
-server/taxonomy.js      label vocabularies
-server/store.js         per-browser JSON storage, 6-hour reuse cache
-data/nike-replay.json   the original's built-in demo run
-reverse-engineering/    raw captures of the original (HTML, headers, live poll responses)
-test/                   node:test suite
+public/                     frontend (static HTML/JS/CSS, unchanged apart from branding)
+server/
+  index.js                  entry point
+  app.js                    HTTP routes, ad_session cookie, static files, CSV, image proxy
+  config.js                 environment configuration, validated at startup
+  db.js                     SQLite schema (node:sqlite; ports to Cloudflare D1 unchanged)
+  runs/engine.js            step-driven run state machine
+  runs/store.js             runs, ads, rows and the 6-hour reuse cache
+  collectors/               scrapecreators.js (live) and fixture.js (offline)
+  decisions/questions.js    every Jev question, option and threshold, in one place
+  decisions/jev.js          Jev client: OpenRouter Decisions API or TypeSafe System One API
+  decisions/offline.js      keyless stand-in that answers in Jev's format
+  decisions/teardown.js     ad -> Jev state -> row
+  decisions/landing.js      landing-page reader and second Jev request
+  lib/                      SSRF-safe fetch, brand input parsing, CSV, labels
+data/nike-replay.json       the original's built-in demo run
+.agents/skills/             agent skills: TypeSafe's official Jev skill, and one for this codebase
+docs/                       API reference, reverse-engineering report, captured evidence
+test/                       node:test suites (no network, no keys)
 ```
+
+## Changing what AdIntel judges
+
+Edit `server/decisions/questions.js`. Option names are part of the frontend contract (`public/static/app.js` maps them to
+display names), so add new ones there too. Read `.agents/skills/typesafe-ai/SKILL.md` first; it explains how to word
+questions for Jev. Coding agents (Codex, Claude Code, Kiro) pick both skills up from `.agents/skills/`.
 
 ## Notes
 
-* The frontend files are Outskill's. They are included to make the rebuild behave identically; confirm you may redistribute them before making this repository public.
-* `driver` and `funnel` label sets, the LLM prompt, the data vendor and the landing-page reader are inferred, not observed. See the report.
-* Landing-page and image fetches go through an SSRF guard (public addresses only, redirects re-checked).
+- The frontend files are the original author's work. Check that you may redistribute them before making this repository public.
+- Landing pages are read with a plain HTTP fetch. Sites that need JavaScript to render show as "no readable text".
+- Outbound fetches (landing pages, images) only go to public addresses. The image proxy only serves Meta CDN hosts.

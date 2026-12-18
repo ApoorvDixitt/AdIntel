@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "id": "9011942a-a94b-447d-b3e3-4963e4e68c0b",
+  "created": "2026-12-18T19:59:24.449Z",
+  "request": {
+   "brands": [
+    "Adidas"
+   ],
+   "country": "US",
+   "per_brand": 1,
+   "reuse": false
+  },
+  "stats": {
+   "status": "done",
+   "analysed": 1,
+   "pulled": 1,
+   "scraped": 1,
+   "errors": 0,
+   "judgments": 17,
+   "elapsed": 58,
+   "mismatches": 0,
+   "pages_read": 0,
+   "analysis_cost": 0.000113274
+  }
+ },
+ "ads": [
+  {
+   "ad_id": "1149304314626119",
+   "brand": "adidas",
+   "page_id": "182162001806727",
+   "page_avatar": "https://scontent.fdub5-2.fna.fbcdn.net/v/t39.35426-6/939358834_1198256695980223_2259489654888557871_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rd11FAxm2AgQ7kNvwGLI1yz&_nc_oc=Adp-ekzG2hKORGZxMbT6z98KLJDa0J5qh8USW7fqPAuK7hnjoxvQ1f-K7P7rprX634Avr6JesGCMnKWdyC-t4tUy&_nc_zt=14&_nc_ht=scontent.fdub5-2.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQUFt6DJR0UaS4qkbQV0i8Ef0aXPTevw4Pp_bSDwpHlKMw&oe=6B2B7680",
+   "format": "dco",
+   "body": "Shop last-minute gifts with Prime fast, free delivery on eligible items.",
+   "headline": "GIFT ADIDAS FAVORITES",
+   "link_description": "",
+   "cta_button": "Shop now",
+   "landing_url": "https://ad.doubleclick.net/ddm/trackclk/N6311.126603.FACEBOOK/B34701063.446941640;dc_trk_aid=627413240;dc_trk_cid=245393698;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;ltd=;dc_tdv=1?https://www.adidas.com/us/prime?mmc=adiPaidSocial_NAM_US_SOC_Multi_RichMedia_LF_AlwaysOn_Meta_COM_Evergreen_CrossCategory_NA_2605_6435_173_NA",
+   "image_urls": [
+    "https://scontent.fdub7-1.fna.fbcdn.net/v/t39.35426-6/932969470_1210596591382291_706081348542744975_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Isx3-keuCRIQ7kNvwERLVI7&_nc_oc=AdrERPYqkq5jT6tzujymgNEb5YIy7Gwr9BZjAEM5dkw0WQtBlVqpmdCSLDSKmcxBysD9bh5xdHpAwL1RCfbEb8iJ&_nc_zt=14&_nc_ht=scontent.fdub7-1.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQUZcBGAgT2iPos6kh1zX_qm1I6GYnhAJp9S5nKM0SQf0w&oe=6B2B76BE",
+    "https://scontent.fdub5-2.fna.fbcdn.net/v/t39.35426-6/932542332_1493661706284239_5170860258800265400_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dsOnw-3tPBgQ7kNvwFqvH8d&_nc_oc=AdrDYxEzfFROCYBkt73BUoZqNrKGsLyPMaN-fBYUASh5w07fa4IaiHWwOMC2qQ3oTZLB8Xrx9XrVc8_89sGre9A1&_nc_zt=14&_nc_ht=scontent.fdub5-2.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQXJsFpNI1l0cmJ8j8f0jUvUaalwmhwh9m_aMcuHkwTd3g&oe=6B2B75C5",
+    "https://scontent.fdub7-1.fna.fbcdn.net/v/t39.35426-6/940774630_1920953889271006_6179524392061942194_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-RB9uLooj6cQ7kNvwFcQiCT&_nc_oc=AdrS0FdlZjQkRroL1_4uRi7Ev3m6jsKhUqCqIgt39aPpCOS5Ur8ItFfhBXvIOiX4u_52uqT6fcEU1zz6sI-WvsMK&_nc_zt=14&_nc_ht=scontent.fdub7-1.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQXMFPvBTkiPwfSrEtpMnDrlAAjDVSv8MEuc212fu7N6XA&oe=6B2B4EA5",
+    "https://scontent.fdub7-1.fna.fbcdn.net/v/t39.35426-6/933079507_1190964279949000_1344266729290324016_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xo7n-FBb-LUQ7kNvwFbN9ah&_nc_oc=AdpppqOLppwgGC9vymosf1j6U6gWv-8HmD-TSqqRNb_y6fCg0JcDFBcp0WkgEA2Z9bx9SQf-yIs02aCk8PGzCLfB&_nc_zt=14&_nc_ht=scontent.fdub7-1.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQX9Eo3ncM_dn0Ia96_aSSyER_plcg1UmZnij15OLom-tQ&oe=6B2B4CBC"
+   ],
+   "video_thumbnail_url": null,
+   "video_url": null,
+   "variant_count": null,
+   "days_running": 9,
+   "card_count": 5,
+   "ad_library_url": "https://www.facebook.com/ads/library/?id=1149304314626119",
+   "is_active": true,
+   "preview_path": "/api/runs/9011942a-a94b-447d-b3e3-4963e4e68c0b/preview/1149304314626119"
+  }
+ ],
+ "rows": [
+  {
+   "ad_id": "1149304314626119",
+   "brand": "adidas",
+   "page_id": "182162001806727",
+   "page_avatar": "https://scontent.fdub5-2.fna.fbcdn.net/v/t39.35426-6/939358834_1198256695980223_2259489654888557871_n.jpg?stp=dst-jpg_s60x60_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=rd11FAxm2AgQ7kNvwGLI1yz&_nc_oc=Adp-ekzG2hKORGZxMbT6z98KLJDa0J5qh8USW7fqPAuK7hnjoxvQ1f-K7P7rprX634Avr6JesGCMnKWdyC-t4tUy&_nc_zt=14&_nc_ht=scontent.fdub5-2.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQUFt6DJR0UaS4qkbQV0i8Ef0aXPTevw4Pp_bSDwpHlKMw&oe=6B2B7680",
+   "format": "dco",
+   "body": "Shop last-minute gifts with Prime fast, free delivery on eligible items.",
+   "headline": "GIFT ADIDAS FAVORITES",
+   "link_description": "",
+   "cta_button": "Shop now",
+   "landing_url": "https://ad.doubleclick.net/ddm/trackclk/N6311.126603.FACEBOOK/B34701063.446941640;dc_trk_aid=627413240;dc_trk_cid=245393698;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;ltd=;dc_tdv=1?https://www.adidas.com/us/prime?mmc=adiPaidSocial_NAM_US_SOC_Multi_RichMedia_LF_AlwaysOn_Meta_COM_Evergreen_CrossCategory_NA_2605_6435_173_NA",
+   "image_urls": [
+    "https://scontent.fdub7-1.fna.fbcdn.net/v/t39.35426-6/932969470_1210596591382291_706081348542744975_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Isx3-keuCRIQ7kNvwERLVI7&_nc_oc=AdrERPYqkq5jT6tzujymgNEb5YIy7Gwr9BZjAEM5dkw0WQtBlVqpmdCSLDSKmcxBysD9bh5xdHpAwL1RCfbEb8iJ&_nc_zt=14&_nc_ht=scontent.fdub7-1.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQUZcBGAgT2iPos6kh1zX_qm1I6GYnhAJp9S5nKM0SQf0w&oe=6B2B76BE",
+    "https://scontent.fdub5-2.fna.fbcdn.net/v/t39.35426-6/932542332_1493661706284239_5170860258800265400_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dsOnw-3tPBgQ7kNvwFqvH8d&_nc_oc=AdrDYxEzfFROCYBkt73BUoZqNrKGsLyPMaN-fBYUASh5w07fa4IaiHWwOMC2qQ3oTZLB8Xrx9XrVc8_89sGre9A1&_nc_zt=14&_nc_ht=scontent.fdub5-2.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQXJsFpNI1l0cmJ8j8f0jUvUaalwmhwh9m_aMcuHkwTd3g&oe=6B2B75C5",
+    "https://scontent.fdub7-1.fna.fbcdn.net/v/t39.35426-6/940774630_1920953889271006_6179524392061942194_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=-RB9uLooj6cQ7kNvwFcQiCT&_nc_oc=AdrS0FdlZjQkRroL1_4uRi7Ev3m6jsKhUqCqIgt39aPpCOS5Ur8ItFfhBXvIOiX4u_52uqT6fcEU1zz6sI-WvsMK&_nc_zt=14&_nc_ht=scontent.fdub7-1.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQXMFPvBTkiPwfSrEtpMnDrlAAjDVSv8MEuc212fu7N6XA&oe=6B2B4EA5",
+    "https://scontent.fdub7-1.fna.fbcdn.net/v/t39.35426-6/933079507_1190964279949000_1344266729290324016_n.jpg?stp=dst-jpg_s600x600_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xo7n-FBb-LUQ7kNvwFbN9ah&_nc_oc=AdpppqOLppwgGC9vymosf1j6U6gWv-8HmD-TSqqRNb_y6fCg0JcDFBcp0WkgEA2Z9bx9SQf-yIs02aCk8PGzCLfB&_nc_zt=14&_nc_ht=scontent.fdub7-1.fna&_nc_gid=O9NKHvpTaXrFx7bC9UScNw&_nc_ss=7b389&oh=00_AQX9Eo3ncM_dn0Ia96_aSSyER_plcg1UmZnij15OLom-tQ&oe=6B2B4CBC"
+   ],
+   "video_thumbnail_url": null,
+   "video_url": null,
+   "variant_count": null,
+   "days_running": 9,
+   "card_count": 5,
+   "ad_library_url": "https://www.facebook.com/ads/library/?id=1149304314626119",
+   "is_active": true,
+   "preview_path": "/api/runs/9011942a-a94b-447d-b3e3-4963e4e68c0b/preview/1149304314626119",
+   "first_line": "Shop last-minute gifts with Prime fast, free delivery on eligible items.",
+   "button_label": "Shop now",
+   "creative_sent": false,
+   "needs_review": "hook_type",
+   "judgments": 17,
+   "cost_usd": 0.000113274,
+   "tokens": 2697,
+   "requests": 1,
+   "lp_status": "error",
+   "hook_type": "urgency_scarcity",
+   "hook_type_conf": 0.52,
+   "offer_type": "delivery_perk",
+   "offer_type_conf": 1,
+   "cta_ask": "buy_now",
+   "cta_ask_conf": 1,
+   "awareness_stage": "product_aware",
+   "awareness_score": 3.08,
+   "awareness_conf": 0.24,
+   "creative_format": "offer_promo",
+   "creative_format_conf": 0.76,
+   "driver": "convenience_time",
+   "driver_conf": 0.99,
+   "funnel": "retargeting_close",
+   "funnel_conf": 0.86,
+   "hook_specificity": 0.31,
+   "hook_specificity_conf": 0.68,
+   "hook_specificity_probs": [
+    0.76,
+    0.16,
+    0.08,
+    0
+   ],
+   "offer_strength": 1.44,
+   "offer_strength_conf": 0.55,
+   "offer_strength_probs": [
+    0.01,
+    0.55,
+    0.44,
+    0
+   ],
+   "durability": 0.81,
+   "durability_conf": 0.69,
+   "durability_probs": [
+    0.25,
+    0.7,
+    0.04,
+    0.01
+   ],
+   "claim_risk": 0.07,
+   "tag_uses_specific_numbers": 0.04,
+   "tag_mentions_price": 0.02,
+   "tag_has_testimonial": 0.02,
+   "tag_has_urgency": 0.37,
+   "tag_has_guarantee": 0.09,
+   "tag_targets_specific_audience": 0.64,
+   "analysis_ms": 24059
+  }
+ ],
+ "state": "done",
+ "terminal": true,
+ "live": false
+}
